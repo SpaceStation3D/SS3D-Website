@@ -41,7 +41,7 @@ The game is being built in Unity, and uses Mirror for networking. For legal reas
 
 All code assets use the {{ link(key="github_game_url", text="**MIT license**", path="/blob/master/Documents/LICENSE-CODE.md") }}, only requiring attribution when used.
 
-All art assets use the {{ link(key="github_game_url", text="**CC BY-NC-SA 4.0 license**", path="/blob/master/Documents/LICENCE-ASSETS.md") }}, requiring attribution, same license, and only for non-commercial uses. Keep in mind that contributions are NOT retractable. Once submitted, the project has the license to use your contribution indefinitely.
+All art assets use the {{ link(key="github_game_url", text="**CC BY-NC-SA 4.0 license**", path="/blob/master/Documents/LICENSE-ASSETS.md") }}, requiring attribution, same license, and only for non-commercial uses. Keep in mind that contributions are NOT retractable. Once submitted, the project has the license to use your contribution indefinitely.
 
 ## Will there be "X" feature?
 
