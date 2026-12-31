@@ -15,7 +15,7 @@ on:
   # Manual rebuild from the Actions tab.
   workflow_dispatch:
   # Lets the game repo trigger an immediate rebuild after publishing a release:
-  #   POST /repos/RE-SS3D/SS3D-Website/dispatches  {"event_type": "game-release"}
+  #   POST /repos/SpaceStation3D/SS3D-Website/dispatches  {"event_type": "game-release"}
   repository_dispatch:
     types: [game-release]
 jobs:
