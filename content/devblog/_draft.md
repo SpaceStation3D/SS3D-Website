@@ -86,6 +86,9 @@ Cute phrase/quote goes here.
   <source src="/assets/img/posts/[insert folder]/Video.mp4" type="video/mp4">
 </video>
 
+// Displaying an audio player:
+{{ audio(src="assets/sfx/Sound.mp3", title="[insert title]") }}
+
 // Displaying 2 videos horizontally
 <div id="doublevid"> 
     <video id="vid1" width="285" height="285" poster="/assets/img/posts/[insert folder]/VideoThumbnail.png" autoplay loop muted> 
