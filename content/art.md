@@ -135,7 +135,7 @@ title = "Art"
 
 # Probably Not
 
-{{ image(kind="post", src="assets/img/art/Konstantin3001/ProbablyNot_Revolt.png") }}
+{{ image(kind="post", src="assets/img/art/ProbablyNot/ProbablyNot_Revolt.png") }}
 
 <div class='horizontal-2' markdown='1'>
 {{ image(kind="split", src="assets/img/art/ProbablyNot/ProbablyNot_Revolt.png") }}
