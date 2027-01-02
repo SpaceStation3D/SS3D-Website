@@ -31,6 +31,9 @@ jobs:
         env:
           # Authenticates the GitHub API call for the latest release (higher rate limit).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The old website served its feed at /feed.xml. Keep that address working for existing subscribers.
+      - name: Keep old feed address
+        run: cp public/atom.xml public/feed.xml
       - name: Fix permissions
         run: |
           chmod -c -R +rX "public/"

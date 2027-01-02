@@ -1,6 +1,10 @@
 # The URL the site will be built for
 base_url = "https://ss3d.space/"
 
+# Used as the name and tagline of the Atom (RSS) feed
+title = "Space Station 3D Devblog"
+description = "Development updates for SS3D, a 3D recreation of Space Station 13."
+
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
 
@@ -9,6 +13,8 @@ build_search_index = false
 
 generate_feed = true
 feed_filename = "atom.xml"
+# Only include the most recent posts (same as the old website)
+feed_limit = 10
 
 [markdown]
 # Whether to do syntax highlighting
