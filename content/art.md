@@ -135,6 +135,8 @@ title = "Art"
 
 # Probably Not
 
+{{ image(kind="post", src="assets/img/art/Konstantin3001/ProbablyNot_Revolt.png") }}
+
 <div class='horizontal-2' markdown='1'>
 {{ image(kind="split", src="assets/img/art/ProbablyNot/ProbablyNot_Revolt.png") }}
 {{ image(kind="split", src="assets/img/art/ProbablyNot/Malf.png") }}
@@ -198,7 +200,10 @@ title = "Art"
 
 <iframe class="video" width="580px" height="325px" src="https://www.youtube-nocookie.com/embed/bOB6af_ZCj0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-{{ image(kind="post", src="assets/img/art/SmokingMan/MedicalScience.png") }}
+<div class='horizontal-2' markdown='1'>
+{{ image(kind="split", src="assets/img/art/SmokingMan/PipesAndGates.png") }}
+{{ image(kind="split", src="assets/img/art/SmokingMan/MedicalScience.png") }}
+</div>
 
 <div class='horizontal-2' markdown='1'>
 {{ image(kind="split", src="assets/img/art/SmokingMan/ShoeStealer.png") }}
