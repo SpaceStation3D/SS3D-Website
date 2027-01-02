@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{#- Overrides Zola's built-in feed template. Feed readers show posts outside of our
+    website, so links and images starting with "/" are turned into full URLs. -#}
+{%- set root = config.base_url | trim_end_matches(pat="/") %}
+{%- set full_href = 'href="' ~ root ~ '/' %}
+{%- set full_src = 'src="' ~ root ~ '/' %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ lang }}">
+    <title>{{ config.title }}</title>
+    <subtitle>{{ config.description }}</subtitle>
+    <link href="{{ feed_url | safe }}" rel="self" type="application/atom+xml"/>
+    <link href="{{ get_url(path="devblog", trailing_slash=true) | safe }}" rel="alternate" type="text/html"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>{{ last_updated | date(format="%+") }}</updated>
+    <id>{{ feed_url | safe }}</id>
+    {%- for page in pages %}
+    {%- set authors = page.authors | default(value=[]) %}
+    {%- if authors | length == 0 %}
+        {%- set authors = page.extra.authors | default(value=["SS3D Team"]) %}
+    {%- endif %}
+    <entry xml:lang="{{ page.lang }}">
+        <title>{{ page.title }}</title>
+        <published>{{ page.date | date(format="%+") }}</published>
+        <updated>{{ page.updated | default(value=page.date) | date(format="%+") }}</updated>
+        {%- for author in authors %}
+        <author>
+            <name>{{ author }}</name>
+        </author>
+        {%- endfor %}
+        <link rel="alternate" href="{{ page.permalink | safe }}" type="text/html"/>
+        <id>{{ page.permalink | safe }}</id>
+        {%- if page.description %}
+        <summary>{{ page.description | trim }}</summary>
+        {%- endif %}
+        <content type="html">{{ page.content | replace(from='href="/', to=full_href) | replace(from='src="/', to=full_src) }}</content>
+    </entry>
+    {%- endfor %}
+</feed>
