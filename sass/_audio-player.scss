@@ -1,0 +1,89 @@
+// Slim single-row audio player, see templates/shortcodes/audio.html
+.audio-player {
+    display: flex;
+    align-items: center;
+    align-self: center;
+    gap: 10px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 580px;
+    height: 36px;
+    margin: 0.5em 0;
+    padding: 0 12px 0 6px;
+    background-color: rgba(255, 255, 255, 0.07);
+    font-size: 14px;
+    line-height: 1;
+
+    [hidden] {
+        display: none;
+    }
+
+    // Native controls, only visible when JavaScript is unavailable
+    audio {
+        flex: 1;
+        min-width: 0;
+        height: 28px;
+    }
+
+    .audio-toggle {
+        flex: none;
+        position: relative;
+        width: 28px;
+        height: 28px;
+        padding: 0;
+        border: 0;
+        background: none;
+        color: inherit;
+        cursor: pointer;
+
+        // Play triangle
+        &::before {
+            content: "";
+            position: absolute;
+            top: 7px;
+            left: 9px;
+            border-style: solid;
+            border-width: 7px 0 7px 12px;
+            border-color: transparent transparent transparent currentColor;
+            border-radius: 0;
+        }
+
+        &:hover {
+            color: $color-link-hover;
+            color: var(--color-link-hover);
+        }
+    }
+
+    // Pause bars
+    &.playing .audio-toggle::before {
+        left: 8px;
+        width: 4px;
+        height: 14px;
+        border-width: 0 4px;
+        border-color: currentColor;
+    }
+
+    .audio-title {
+        flex: 0 1 auto;
+        max-width: 45%;
+        overflow: hidden;
+        line-height: 1.4;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .audio-seek {
+        flex: 1;
+        min-width: 40px;
+        height: 4px;
+        margin: 0;
+        accent-color: $color-link;
+        accent-color: var(--color-link);
+        cursor: pointer;
+    }
+
+    .audio-time {
+        flex: none;
+        font-variant-numeric: tabular-nums;
+    }
+}
